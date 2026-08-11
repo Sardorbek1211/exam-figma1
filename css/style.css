@@ -1,0 +1,225 @@
+/* red hat display */
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+font-family: "Red Hat Display", sans-serif;
+}
+.container{
+max-width: 1112px;
+width: 100%;
+margin: 0 auto;
+}
+.header{
+padding: 25px 0;
+}
+.navbar{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.navbar-nav{
+color: #222;
+font-size: 22px;
+font-weight: 700;
+border-bottom: 1px solid #222;
+}
+.nav-list{
+display: flex;
+align-items: center;
+gap: 35px;
+}
+.item-link{
+color: #222;
+font-size: 14px;
+}
+.navbar-icon{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.hero{
+padding: 55px 0;
+background: #fdf9f6;
+}
+.hero-box{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.hero-left{
+width: 48%;
+}
+.hero-title{
+max-width: 450px;
+font-size: 42px;
+margin-bottom: 25px;
+}
+.hero-text{
+max-width: 430px;
+color: #777;
+font-size: 14px;
+margin-bottom: 30px;
+}
+.hero-btn{
+padding: 14px 28px;
+border: none;
+background: #402f2c;
+color: white;
+}
+.hero-right{
+width: 48%;
+position: relative;
+}
+.hero-image{
+width: 100%;
+height: 300px;
+}
+.img-second{
+display: flex;
+align-items: end;
+background-color: #f9f6f5;
+}
+.company{
+padding: 35px 0;
+}
+.company-list{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.company-item{
+font-size: 14px;
+color: #555;
+font-weight: 600;
+}
+.fedex{
+font-size: 40px;
+}
+.product {
+padding: 70px 0;
+}
+.product-top{
+display: flex;
+align-items: flex-end;
+justify-content: space-between;
+margin-bottom: 35px;
+}
+.product-left{
+width: 50%;
+border: 1px solid #faf7f7;
+}
+.product-title {
+font-size: 30px;
+margin-bottom: 12px;
+}
+.product-text{
+color: #777;
+font-size: 13px;
+line-height: 1.6;
+}
+.product-link{
+color: #222;
+font-size: 13px;
+}
+.product-list{
+display: flex;
+gap: 20px;
+}
+.product-second{
+width: 50%;
+border: 1px solid #ffffff;
+}
+.product-list > .product{
+width: 50%;
+border: 1px solid #eee;
+padding: 0;
+}
+.second-image{
+width: 100%;
+height: 270px;
+background: #f5eee9;
+}
+.image-img{
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+.product-image{
+width: 100%;
+height: 270px;
+background: #f5eee9;
+}
+.card-second-img{
+width: 100%;
+height: 100%;
+}
+.product-card-left{
+padding: 20px;
+}
+.product-card-right{
+padding: 30px;
+}
+.product-title-second{
+font-size: 30px;
+}
+.product-subtitle-second{
+color: #777;
+font-size: 12px;
+line-height: 1.6;
+margin-bottom: 20px;
+}
+.product-foot{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.foot-btns{
+display: flex;
+gap: 10px;
+}
+.btns-btn{
+padding: 9px 15px;
+border: none;
+background: #402f2c;
+color: white;
+font-size: 11px;
+}
+.btns-cart{
+padding: 8px 12px;
+border: 1px solid #402f2c;
+background: white;
+color: #402f2c;
+font-size: 11px;
+}
+.product-price{
+font-size: 14px;
+font-weight: 600;
+display: flex;
+align-items: center;
+justify-content: end;
+}
+.statistics{
+padding: 45px 0;
+background: #fdf9f6;
+}
+.statistics-list{
+display: flex;
+align-items: center;
+justify-content: space-around;
+text-align: center;
+}
+.statistics-item{
+width: 50%;
+}
+.statistics-title{
+font-size: 28px;
+margin-bottom: 8px;
+}
+.statistics-text{
+color: #777;
+font-size: 12px;
+}
